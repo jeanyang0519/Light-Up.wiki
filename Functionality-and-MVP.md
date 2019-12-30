@@ -8,5 +8,7 @@
 * Users will be able to connect with other users
 ### 4. Chat
 * Users will be able to chat with their connections
-### 5. Search
+---------
+### Bonus Feature 
+### 1. Search
 * Users will be able to search other users based on keywords
