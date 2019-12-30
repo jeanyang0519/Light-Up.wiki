@@ -1,2 +1,2 @@
-Backend: Node, Express, MongoDB
-Frontend: React with Redux
+* Backend: Node, Express, MongoDB
+* Frontend: React with Redux
